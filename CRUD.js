@@ -2,9 +2,9 @@ const express = require('express');
 const app = express(); 
 app.use(express.json()); 
 let students = [     
-    { id: 1, name: "Amit", course: "CSE" },     
-    { id: 2, name: "Rahul", course: "AIML" },     
-    { id: 3, name: "Priya", course: "IT" } 
+    { id: 1, name: "Naman", course: "Aiml" },     
+    { id: 2, name: "Raniksha", course: "Cse" },     
+    { id: 3, name: "Shriya", course: "Ece" } 
 ]; 
 
 // GET 
